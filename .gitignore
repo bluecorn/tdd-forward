@@ -1,0 +1,9 @@
+# tdd-forward, from the harness's template: the keeper built from the crate, the per-machine values, the
+# language's tool folder, which for Rust is the same target folder; a spike's outputs as the project names them
+/target
+instance.local.*
+# the template of that file is the core's, tracked, so that a project that pins the core has it
+!/templates/environment/instance.local.md
+# the mutation tool run by hand before a merge writes its folder at the root
+/mutants.out
+/mutants.out.old

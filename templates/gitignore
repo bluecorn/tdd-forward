@@ -1,0 +1,6 @@
+# <project>, from the harness's template: the binary built outside the core, the per-machine values, the
+# language's tool folder, the human's editor's folder; a spike's outputs as the project names them
+/target
+instance.local.*
+<the language's tool folder, .dart_tool/ for one>
+<the folder of the human's editor, where they run a test from one at a checkpoint, .vscode/ for one>
