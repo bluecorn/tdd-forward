@@ -5,8 +5,8 @@ by separate writers, and the keeper commits each step only after checking its or
 keeper is a command-line tool with no model in it: a state machine whose state is the unit's last commit.
 
 **Status.** The keeper's three commands stand. So far tdd-forward has been used on itself. Not yet seen in use:
-an abort and its retry, a returned, an amendment, a step taken again, a test green on arrival, a coordinator
-handed over between two steps, and a writer's `/compact`.
+an abort and its retry, a returned, a step taken again, a test green on arrival, a coordinator handed over
+between two steps, and a writer's `/compact`.
 
 **Contents**
 

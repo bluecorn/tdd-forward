@@ -99,7 +99,11 @@ file copied into `.claude/` by hand, the init skill's step 5, again when a newer
 - **A dialogue.** By the `dialogue` skill: facts looked up and never asked of the human; what the session can predict
   stated as assumed; what it cannot asked as one open question at a time, with no answers attached; the answer said
   back and tested. Ways are enumerated only for a fork that remains, each grounded or labelled with its divergence,
-  with "yes" to a recommendation. A question restated as steps, one a line, when the human asks.
+  with "yes" to a recommendation. A question restated as steps, one a line, when the human asks. Short and direct,
+  in plain words: the mechanism in two or three sentences, the fork in one, the ways one line each grounded by a
+  fact's number, no restating of the sources. A unit's dialogue asks only what the design's source leaves open in
+  the product's contract; an implementation choice goes to the writer who makes it, noted in the commit's body by
+  `--note`; a project's values go to its configuration dialogue.
 - **The gate.** The human reviews the unit's whole diff first, `git diff <main>...unit/<stem>`, then the log; the
   writers' answers are input and never the gate.
 
